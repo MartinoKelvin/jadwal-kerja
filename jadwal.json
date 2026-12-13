@@ -29,7 +29,10 @@
     {"tanggal": "2026-11-13", "mulai": "14:00", "selesai": "15:30", "judul": "Nonton seminar proposal (sempro)", "lokasi": "D304", "jenis": "sempro"},
     {"tanggal": "2026-11-26", "mulai": "10:00", "selesai": "12:00", "judul": "Sidang sempro (saya penguji)", "lokasi": "", "jenis": "sempro"},
     {"tanggal": "2026-11-15", "mulai": "12:00", "selesai": "12:30", "judul": "Chat perwakilan ormawa", "lokasi": "", "jenis": "lain"},
-    {"tanggal": "2026-11-22", "mulai": "10:00", "selesai": "12:00", "judul": "Meet bersama Bang Ezi", "lokasi": "https://meet.google.com/cuu-jqbw-rki", "jenis": "lain"}
+    {"tanggal": "2026-11-22", "mulai": "10:00", "selesai": "12:00", "judul": "Meet bersama Bang Ezi", "lokasi": "https://meet.google.com/cuu-jqbw-rki", "jenis": "lain"},
+    {"tanggal": "2026-12-14", "mulai": "10:20", "selesai": "12:50", "judul": "Seminar proposal: Jana Rohman Wasiso", "lokasi": "D.302", "jenis": "sempro"},
+    {"tanggal": "2026-12-14", "mulai": "13:50", "selesai": "14:50", "judul": "Seminar proposal: Sigit Kurnia Hartawan", "lokasi": "D.302", "jenis": "sempro"},
+    {"tanggal": "2026-12-14", "mulai": "15:00", "selesai": "16:00", "judul": "Seminar proposal: Ica", "lokasi": "D.302", "jenis": "sempro"}
   ],
 
   "tugas": [
